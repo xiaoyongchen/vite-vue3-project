@@ -14,4 +14,6 @@ userApi.testApi();
     </div>
     <div>{{ nickName }}</div>
   <svg-icon icon-class="tree" style="height: 25px;width: 16px;"/>
+  <svg-icon class-name="m-8" icon-class="tree" style="height: 25px;width: 16px;"/>
+
 </template>

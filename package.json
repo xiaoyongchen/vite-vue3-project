@@ -13,7 +13,6 @@
     "test": "echo \"Error: no test specified\" && exit 0"
   },
   "dependencies": {
-    "@unocss/reset": "^66.1.0-beta.12",
     "@vueuse/core": "^13.1.0",
     "axios": "^1.8.4",
     "date-fns": "^4.1.0",

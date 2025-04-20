@@ -1,7 +1,6 @@
 import { createApp } from 'vue'
 import App from './App.vue'
 import 'virtual:uno.css'
-import '@unocss/reset/normalize.css'
 // 引入svg图标
 import 'virtual:svg-icons-register'
 import SvgIcon from './components/SvgIcon/index.vue'
