@@ -1,9 +1,11 @@
 <script setup>
 import { useUserStore } from "@/store/modules/user";
+import userApi from "./utils/http/demo";
 const userStore = useUserStore();
 const token = userStore.token;
 const nickName = userStore.userInfo.nickname;
 userStore.setToken("123456");
+userApi.testApi();
 </script>
 
 <template>
