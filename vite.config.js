@@ -31,16 +31,11 @@ export default defineConfig(({ command, mode }) => {
       open: true,
       proxy: {
         // https://cn.vitejs.dev/config/#server-proxy
-        // '/api': {
-        //   target: 'http://0.0.0.0:11621',
-        //   changeOrigin: true,
-        //   rewrite: (p) => p.replace(/^\/api/, '')
-        // },
-        '/apis': {
-          target: 'http://apis.juhe.cn',
+        '/api': {
+          target: 'http://0.0.0.0:11621',
           changeOrigin: true,
-          rewrite: (path) => path.replace(/^\/apis/, '')
-        }
+          rewrite: (p) => p.replace(/^\/api/, '')
+        },
       }
     },
     resolve: {
