@@ -13,6 +13,10 @@
     "test": "echo \"Error: no test specified\" && exit 0"
   },
   "dependencies": {
+    "fast-glob": "^3.3.3",
+    "unplugin-vue-setup-extend-plus": "^1.0.1",
+    "vite-plugin-compression": "^0.5.1",
+    "vite-plugin-svg-icons": "^2.0.1",
     "vue": "^3.5.13"
   },
   "devDependencies": {
@@ -21,7 +25,10 @@
     "@vitejs/plugin-vue": "^5.2.2",
     "husky": "^9.1.7",
     "lint-staged": "^15.5.1",
-    "vite": "^6.3.1"
+    "unplugin-auto-import": "^19.1.2",
+    "vite": "^6.3.1",
+    "vite-plugin-cdn-import": "^1.0.1",
+    "vite-plugin-externals": "^0.6.2"
   },
   "lint-staged": {
     "*.{js,jsx,vue}": [
