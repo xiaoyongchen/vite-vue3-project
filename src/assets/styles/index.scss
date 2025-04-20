@@ -1,5 +1,5 @@
-@use "variables.scss";
-@use "reset.scss";
+@use "./variables.scss";
+@use "./reset.scss";
 #app {
     width: 100vw;
     max-width: 1280px;
