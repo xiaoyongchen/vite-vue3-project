@@ -12,7 +12,8 @@ export default function createCdnImport(isBuild) {
         }),
         cdnImport({
             modules: [
-                { name: 'vue', var: 'Vue', path: 'https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js' }
+                { name: 'vue', var: 'Vue', path: 'https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js' },
+                { name: 'pinia', var: "Pinia", path: 'https://cdn.jsdelivr.net/npm/pinia@3.0.2/dist/pinia.iife.min.js' }
             ]
         })
     ]
