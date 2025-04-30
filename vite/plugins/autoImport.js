@@ -1,11 +1,17 @@
 import autoImport from 'unplugin-auto-import/vite'
 
+/**
+ * 自动导入
+ * @des 常用的 vue vue-router pinia axios
+ * @returns 
+ */
 export default function createAutoImport() {
     return autoImport({
-        imports: [
+        presets: [
             'vue',
             'vue-router',
-            'pinia'
+            'pinia',
+            'axios',
         ],
         dts: false
     })

@@ -9,7 +9,7 @@ export default defineConfig(({ command, mode }) => {
     plugins: [...createVitePlugins(env, isBuild)],
     build: {
       rollupOptions: {
-        external: isBuild ? ['vue', 'pinia'] : [], // 忽略第三方库, 如果设置了cdn，兼容
+        external: isBuild ? ['vue', 'pinia', 'axios', 'vue-router'] : [], // 忽略第三方库, 如果设置了cdn，兼容
         output: { // 单独打包，利用浏览器缓存
           manualChunks(id) {
             if (id.includes('node_modules')) return 'vendor'
